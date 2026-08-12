@@ -8,15 +8,14 @@ reviewer_archive_url: null
 author:
   name: Nick Somitsch
   orcid: https://orcid.org/0009-0005-5436-4445
-  # Use "Independent Researcher" unless UIBK approves institutional affiliation in writing.
-  affiliation: null
-  email: null
+  affiliation: "Independent Researcher, Innsbruck, Austria"
+  email: nick.somitsch@student.uibk.ac.at
   corresponding_author: true
-  contributions: null
+  contributions: "Nick Somitsch: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft, Writing – review and editing, and Project administration."
 declarations:
   # These values are author-supplied and never inferred by the builder.
-  funding: null
-  competing_interests: null
+  funding: "No funding was received for conducting this study."
+  competing_interests: "Nick Somitsch is the creator and maintainer of NeuroSelect. He declares no financial interests or other competing interests relevant to this work."
   ethics: null
   consent_to_participate: "Not applicable; no participant was recruited and nobody used NeuroSelect."
   consent_for_publication: "Not applicable; no participant-authored communication is reported."
@@ -47,17 +46,17 @@ gates:
     checked_on: 2026-08-04
     public_note: The author supplied the ORCID; its public record resolved to Nick Somitsch on 2026-08-04.
   authorship_confirmed:
-    status: pending
-    checked_on: null
-    public_note: Confirm sole authorship or document qualifying contributions and final CRediT roles.
+    status: satisfied
+    checked_on: 2026-08-05
+    public_note: Nick Somitsch confirmed sole authorship and the recorded CRediT contribution roles.
   funding_confirmed:
-    status: pending
-    checked_on: null
-    public_note: Author must supply the exact funding declaration; no funding status is inferred.
+    status: satisfied
+    checked_on: 2026-08-05
+    public_note: The author confirmed that no funding was received for conducting this study.
   competing_interests_confirmed:
-    status: pending
-    checked_on: null
-    public_note: Author must supply the exact competing-interests declaration.
+    status: satisfied
+    checked_on: 2026-08-05
+    public_note: The author supplied and confirmed the recorded competing-interests declaration.
   secondary_use_wording_approved:
     status: pending
     checked_on: null
@@ -67,17 +66,17 @@ gates:
     checked_on: null
     public_note: Independent review must cover EEG terminology, statistics, calibration, replay boundaries, candidate generation, and limitations.
   ai_use_disclosure_confirmed:
-    status: pending
-    checked_on: null
-    public_note: Confirm the tracked Codex assistance disclosure accurately describes actual use.
+    status: satisfied
+    checked_on: 2026-08-05
+    public_note: The author confirmed that the tracked Codex assistance disclosure accurately describes actual use.
   selected_route_approved:
-    status: pending
-    checked_on: null
-    public_note: Neuroinformatics subscription publication was selected; final confirmation still requires completed declarations and no simultaneous consideration elsewhere.
+    status: satisfied
+    checked_on: 2026-08-05
+    public_note: The author selected Neuroinformatics subscription publication and confirmed that the manuscript is unpublished and not under consideration elsewhere.
   uibk_affiliation_approved:
-    status: pending
-    checked_on: null
-    public_note: UIBK must confirm in writing that student affiliation is truthful for this independent work.
+    status: not_applicable
+    checked_on: 2026-08-05
+    public_note: The author selected Independent Researcher and does not claim University of Innsbruck affiliation.
   rbet_apc_fully_covered:
     status: not_applicable
     checked_on: 2026-08-04

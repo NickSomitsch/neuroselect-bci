@@ -28,18 +28,22 @@ submission remains fail-closed.
 
 ## Institutional and author metadata
 
-- [ ] Obtain institutionally approved wording for secondary use of public, deidentified Study P
-  data; do not independently assert exemption.
-- [ ] Ask whether University of Innsbruck affiliation is truthful for independently conducted
-  student work; otherwise use `Independent Researcher`.
+- [ ] Obtain an appropriate determination or accepted wording for secondary use of public,
+  deidentified Study P data; do not independently assert exemption.
+- [x] Record the author as `Independent Researcher, Innsbruck, Austria`; no University of
+  Innsbruck affiliation is claimed.
 - [x] Confirm that Neuroinformatics requires an active correspondence email but does not require
   an institutional email for an unaffiliated author.
 - [x] Confirm ORCID (`https://orcid.org/0009-0005-5436-4445`).
-- [ ] Confirm funding statement.
-- [ ] Confirm competing-interest statement.
-- [ ] Confirm final CRediT roles.
-- [ ] Confirm final authorship. A reviewer becomes an author only after a qualifying intellectual
+- [x] Confirm active correspondence email (`nick.somitsch@student.uibk.ac.at`).
+- [x] Confirm funding statement.
+- [x] Confirm competing-interest statement.
+- [x] Confirm final CRediT roles.
+- [x] Confirm sole authorship. A reviewer becomes an author only after a qualifying intellectual
   contribution and acceptance of responsibility.
+- [x] Confirm the tracked OpenAI Codex assistance disclosure.
+- [x] Confirm that the manuscript is unpublished and is not under consideration by another
+  journal.
 
 ## Venue preparation and archive
 

@@ -114,7 +114,18 @@ def test_tracked_release_and_submission_specs_encode_zero_cost_route() -> None:
     assert release.tag == "v0.1.0"
     assert release.zenodo_doi == "10.5281/zenodo.21793545"
     assert spec.author.orcid == "https://orcid.org/0009-0005-5436-4445"
+    assert spec.author.affiliation == "Independent Researcher, Innsbruck, Austria"
+    assert spec.author.email == "nick.somitsch@student.uibk.ac.at"
+    assert spec.author.contributions is not None
+    assert spec.declarations.funding == "No funding was received for conducting this study."
+    assert spec.declarations.competing_interests is not None
     assert spec.gates["orcid_validated"].status == "satisfied"
+    assert spec.gates["authorship_confirmed"].status == "satisfied"
+    assert spec.gates["funding_confirmed"].status == "satisfied"
+    assert spec.gates["competing_interests_confirmed"].status == "satisfied"
+    assert spec.gates["ai_use_disclosure_confirmed"].status == "satisfied"
+    assert spec.gates["selected_route_approved"].status == "satisfied"
+    assert spec.gates["uibk_affiliation_approved"].status == "not_applicable"
     assert spec.gates["rbet_apc_fully_covered"].status == "not_applicable"
     assert len(release.artifact_sources) == 11
     assert selected_journal(spec) == "neuroinformatics"
